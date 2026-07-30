@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>경영의사결정 대시보드</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-logo">
+      <span class="logo-subtitle">Data Platform</span>
+      <div class="logo-main">
+        <span class="logo-kbiz">KBIZ</span>
+        <span class="logo-text">중소기업중앙회</span>
+      </div>
+    </div>
+    <nav class="header-nav">
+      <a href="#" class="nav-item active">대시보드</a>
+      <a href="#" class="nav-item">기업 검색</a>
+      <a href="#" class="nav-item">정책 추천</a>
+      <a href="#" class="nav-item">통계 분석</a>
+      <a href="#" class="nav-item">데이터 관리</a>
+      <a href="#" class="nav-item">시스템 관리</a>
+    </nav>
+    <div class="header-right">
+      <button class="notification-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z" fill="#555555"/>
+        </svg>
+      </button>
+      <div class="user-info">
+        <div class="user-details">
+          <div class="user-name-role">
+            <span class="user-name">김중앙</span>
+            <span class="divider"></span>
+            <span class="user-role">관리자</span>
+          </div>
+          <span class="last-access">최근 접속 2026.05.20 08:57</span>
+        </div>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M7 10l5 5 5-5H7z" fill="#999999"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="hero-title">경영의사결정 대시보드</h1>
+    <p class="hero-desc">공제사업과 자체사업의 성과, 회원 변화, 수익·비용의 흐름을 확인하고 경영 판단에 필요한 흐름을 파악합니다.</p>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="content-wrapper">
+      <!-- Top Cards Row -->
+      <div class="cards-row">
+        <!-- 공제사업 가입/부금 현황 -->
+        <div class="card-section">
+          <div class="card-header">
+            <div class="card-title-group">
+              <h2 class="card-title">공제사업 가입/부금 현황</h2>
+              <p class="card-desc">사업별 가입 규모와 부금 잔약을 막대차트로 함께 비교합니다.</p>
+            </div>
+            <span class="card-badge">가입 : 만명 · 부금 : 조원</span>
+          </div>
+          <div class="card-content">
+            <div class="chart-header">
+              <span class="chart-title">공제사업별 가입자 및 부금 잔액</span>
+              <span class="chart-subtitle">노란우산/공제기금/보증공제/PL보험</span>
+            </div>
+            <div class="chart-area">
+              <div class="chart-container">
+                <span class="y-label top">높음</span>
+                <div class="bar-chart">
+                  <div class="bar-group">
+                    <div class="bar-wrapper">
+                      <span class="bar-value red">42.8</span>
+                      <div class="bar red" style="height: 157px;"></div>
+                    </div>
+                    <div class="bar-wrapper">
+                      <span class="bar-value blue">15.2</span>
+                      <div class="bar blue" style="height: 105px;"></div>
+                    </div>
+                  </div>
+                  <div class="bar-group">
+                    <div class="bar-wrapper">
+                      <span class="bar-value red">8.7</span>
+                      <div class="bar red" style="height: 78px;"></div>
+                    </div>
+                    <div class="bar-wrapper">
+                      <span class="bar-value blue">2.4</span>
+                      <div class="bar blue" style="height: 52px;"></div>
+                    </div>
+                  </div>
+                  <div class="bar-group">
+                    <div class="bar-wrapper">
+                      <span class="bar-value red">4.2</span>
+                      <div class="bar red" style="height: 56px;"></div>
+                    </div>
+                    <div class="bar-wrapper">
+                      <span class="bar-value blue">0.9</span>
+                      <div class="bar blue" style="height: 34px;"></div>
+                    </div>
+                  </div>
+                  <div class="bar-group">
+                    <div class="bar-wrapper">
+                      <span class="bar-value red">2.1</span>
+                      <div class="bar red" style="height: 51px;"></div>
+                    </div>
+                    <div class="bar-wrapper">
+                      <span class="bar-value blue">0.3</span>
+                      <div class="bar blue" style="height: 24px;"></div>
+                    </div>
+                  </div>
+                </div>
+                <span class="y-label bottom">낮음</span>
+                <div class="x-labels">
+                  <span>노란우산</span>
+                  <span>공제기금</span>
+                  <span>보증공제</span>
+                  <span>PL단체보험</span>
+                </div>
+              </div>
+            </div>
+            <div class="summary-cards">
+              <div class="summary-card dark">
+                <span class="summary-label">총 가입자</span>
+                <span class="summary-value">57.8만명</span>
+              </div>
+              <div class="summary-card light">
+                <span class="summary-label">총 부금 잔액</span>
+                <span class="summary-value">18.8조</span>
+              </div>
+              <div class="summary-card light">
+                <span class="summary-label">월 신규가입</span>
+                <span class="summary-value">+12,840</span>
+              </div>
+              <div class="summary-card light">
+                <span class="summary-label">부금 납입률</span>
+                <span class="summary-value">96.2%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 조합운영 및 자체사업 현황 -->
+        <div class="card-section">
+          <div class="card-header">
+            <div class="card-title-group">
+              <h2 class="card-title">조합운영 및 자체사업 현황</h2>
+              <p class="card-desc">협동조합·조합원 현황과 자체사업 수입과 비용 구조를 확인합니다.</p>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="chart-header">
+              <span class="chart-title">자체사업 수입·비용</span>
+              <span class="chart-subtitle">분기별 수지</span>
+            </div>
+            <div class="chart-area">
+              <div class="quarter-chart">
+                <div class="quarter-bars">
+                  <div class="quarter-group">
+                    <div class="quarter-bar-container">
+                      <div class="quarter-bar yellow" style="height: 120px;"></div>
+                      <div class="quarter-bar red" style="height: 90px;"></div>
+                    </div>
+                    <span class="quarter-label">1Q</span>
+                  </div>
+                  <div class="quarter-group">
+                    <div class="quarter-bar-container">
+                      <div class="quarter-bar yellow" style="height: 140px;"></div>
+                      <div class="quarter-bar red" style="height: 110px;"></div>
+                    </div>
+                    <span class="quarter-label">2Q</span>
+                  </div>
+                  <div class="quarter-group">
+                    <div class="quarter-bar-container">
+                      <div class="quarter-bar yellow" style="height: 130px;"></div>
+                      <div class="quarter-bar red" style="height: 100px;"></div>
+                    </div>
+                    <span class="quarter-label">3Q</span>
+                  </div>
+                  <div class="quarter-group">
+                    <div class="quarter-bar-container">
+                      <div class="quarter-bar yellow" style="height: 90px;"></div>
+                      <div class="quarter-bar red" style="height: 70px;"></div>
+                    </div>
+                    <span class="quarter-label">4Q(E)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="summary-cards">
+              <div class="summary-card yellow-card">
+                <span class="summary-label">수입</span>
+                <span class="summary-value">912억</span>
+              </div>
+              <div class="summary-card red-card">
+                <span class="summary-label">비용</span>
+                <span class="summary-value">728억</span>
+              </div>
+              <div class="summary-card light">
+                <span class="summary-label">수지</span>
+                <span class="summary-value">+184억</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Report Section -->
+      <div class="report-section">
+        <div class="report-header">
+          <div class="report-filter">
+            <span class="filter-label">보고서 목록</span>
+            <div class="date-picker">
+              <input type="text" value="2022" class="date-input">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M6 2v2M14 2v2M3 8h14M5 4h10a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="#777" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <span class="date-separator">~</span>
+            <div class="date-picker">
+              <input type="text" value="2025" class="date-input">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M6 2v2M14 2v2M3 8h14M5 4h10a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z" stroke="#777" stroke-width="1.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="report-actions">
+            <button class="action-btn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="6" stroke="#555" stroke-width="1.5"/><path d="M14 14l4 4" stroke="#555" stroke-width="1.5"/></svg></button>
+            <button class="action-btn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 3h6v6H3zM11 3h6v6h-6zM3 11h6v6H3zM11 11h6v6h-6z" stroke="#555" stroke-width="1.5"/></svg></button>
+            <button class="action-btn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="4" r="1.5" fill="#555"/><circle cx="10" cy="10" r="1.5" fill="#555"/><circle cx="10" cy="16" r="1.5" fill="#555"/></svg></button>
+          </div>
+        </div>
+
+        <!-- Year Stats -->
+        <div class="year-stats">
+          <div class="year-stats-header">
+            <span class="stats-title">연도별 활성회원 수</span>
+            <span class="stats-subtitle">노란우산/공제기금/보증공제/PL보험</span>
+          </div>
+          <div class="year-cards">
+            <div class="year-card">
+              <span class="year">2022</span>
+              <span class="count">576</span>
+            </div>
+            <div class="year-card">
+              <span class="year">2023</span>
+              <span class="count">966</span>
+            </div>
+            <div class="year-card">
+              <span class="year">2024</span>
+              <span class="count">1,944</span>
+            </div>
+            <div class="year-card">
+              <span class="year">2025</span>
+              <span class="count">1,909</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Charts Row -->
+        <div class="charts-row">
+          <!-- 연도별 신규 회원 및 매출액 성장 추이 -->
+          <div class="chart-card">
+            <div class="chart-card-header">
+              <span class="chart-card-title">연도별 신규 회원 및 매출액 성장 추이</span>
+              <button class="more-btn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="4" cy="10" r="1.5" fill="#999"/><circle cx="10" cy="10" r="1.5" fill="#999"/><circle cx="16" cy="10" r="1.5" fill="#999"/></svg></button>
+            </div>
+            <div class="combo-chart">
+              <div class="combo-y-axis left">
+                <span>16,000,000,000</span>
+                <span>14,000,000,000</span>
+                <span>12,000,000,000</span>
+                <span>11,000,000,000</span>
+                <span>8,000,000,000</span>
+                <span>6,000,000,000</span>
+                <span>4,000,000,000</span>
+              </div>
+              <div class="combo-chart-area">
+                <div class="combo-bars">
+                  <div class="combo-bar-group">
+                    <div class="combo-bar yellow" style="height: 60px;"></div>
+                    <div class="combo-bar red" style="height: 40px;"></div>
+                    <span class="combo-label">2022</span>
+                  </div>
+                  <div class="combo-bar-group">
+                    <div class="combo-bar yellow" style="height: 80px;"></div>
+                    <div class="combo-bar red" style="height: 55px;"></div>
+                    <span class="combo-label">2023</span>
+                  </div>
+                  <div class="combo-bar-group">
+                    <div class="combo-bar yellow" style="height: 120px;"></div>
+                    <div class="combo-bar red" style="height: 90px;"></div>
+                    <span class="combo-label">2024</span>
+                  </div>
+                  <div class="combo-bar-group">
+                    <div class="combo-bar yellow" style="height: 150px;"></div>
+                    <div class="combo-bar red" style="height: 110px;"></div>
+                    <span class="combo-label">2025</span>
+                  </div>
+                </div>
+                <svg class="line-chart" viewBox="0 0 400 180" preserveAspectRatio="none">
+                  <polyline points="50,150 150,120 250,60 350,20" fill="none" stroke="#000" stroke-width="2"/>
+                  <circle cx="50" cy="150" r="4" fill="#000"/>
+                  <circle cx="150" cy="120" r="4" fill="#000"/>
+                  <circle cx="250" cy="60" r="4" fill="#000"/>
+                  <circle cx="350" cy="20" r="4" fill="#000"/>
+                </svg>
+              </div>
+              <div class="combo-y-axis right">
+                <span>3,500</span>
+                <span>3,000</span>
+                <span>2,500</span>
+                <span>2,000</span>
+                <span>1,500</span>
+                <span>1,000</span>
+                <span>500</span>
+              </div>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-item"><span class="legend-color yellow"></span>매출액</span>
+              <span class="legend-item"><span class="legend-color red"></span>신규가입</span>
+            </div>
+          </div>
+
+          <!-- 업종별 매출 비중 -->
+          <div class="chart-card">
+            <div class="chart-card-header">
+              <span class="chart-card-title">업종별 매출 비중</span>
+              <button class="more-btn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="4" cy="10" r="1.5" fill="#999"/><circle cx="10" cy="10" r="1.5" fill="#999"/><circle cx="16" cy="10" r="1.5" fill="#999"/></svg></button>
+            </div>
+            <div class="donut-chart-container">
+              <div class="donut-chart">
+                <svg viewBox="0 0 200 200">
+                  <circle cx="100" cy="100" r="70" fill="none" stroke="#D23345" stroke-width="30" stroke-dasharray="110 330" stroke-dashoffset="0"/>
+                  <circle cx="100" cy="100" r="70" fill="none" stroke="#536EB8" stroke-width="30" stroke-dasharray="88 352" stroke-dashoffset="-110"/>
+                  <circle cx="100" cy="100" r="70" fill="none" stroke="#F5C842" stroke-width="30" stroke-dasharray="77 363" stroke-dashoffset="-198"/>
+                  <circle cx="100" cy="100" r="70" fill="none" stroke="#2D3447" stroke-width="30" stroke-dasharray="66 374" stroke-dashoffset="-275"/>
+                  <circle cx="100" cy="100" r="70" fill="none" stroke="#999999" stroke-width="30" stroke-dasharray="55 385" stroke-dashoffset="-341"/>
+                </svg>
+              </div>
+              <div class="donut-legend">
+                <div class="donut-legend-item"><span class="donut-color" style="background:#D23345"></span>서비스<span class="donut-value">--</span></div>
+                <div class="donut-legend-item"><span class="donut-color" style="background:#536EB8"></span>소매업<span class="donut-value">--</span></div>
+                <div class="donut-legend-item"><span class="donut-color" style="background:#F5C842"></span>제조업<span class="donut-value">--</span></div>
+                <div class="donut-legend-item"><span class="donut-color" style="background:#2D3447"></span>서비스업<span class="donut-value">--</span></div>
+                <div class="donut-legend-item"><span class="donut-color" style="background:#999999"></span>외식업<span class="donut-value">--</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Charts Row -->
+        <div class="charts-row">
+          <!-- 회원이탈 모니터링 -->
+          <div class="chart-card">
+            <div class="chart-card-header">
+              <span class="chart-card-title">회원이탈 모니터링</span>
+              <button class="more-btn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="4" cy="10" r="1.5" fill="#999"/><circle cx="10" cy="10" r="1.5" fill="#999"/><circle cx="16" cy="10" r="1.5" fill="#999"/></svg></button>
+            </div>
+            <div class="area-chart-container">
+              <div class="area-y-axis">
+                <span>12</span>
+                <span>11</span>
+                <span>10</span>
+                <span>09</span>
+                <span>08</span>
+                <span>07</span>
+                <span>06</span>
+              </div>
+              <div class="area-chart">
+                <svg viewBox="0 0 500 200" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="blueGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#536EB8" stop-opacity="0.3"/>
+                      <stop offset="100%" stop-color="#536EB8" stop-opacity="0.05"/>
+                    </linearGradient>
+                    <linearGradient id="redGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#D23345" stop-opacity="0.3"/>
+                      <stop offset="100%" stop-color="#D23345" stop-opacity="0.05"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,180 Q50,160 100,140 T200,100 T300,80 T400,60 T500,40 L500,200 L0,200 Z" fill="url(#blueGrad)"/>
+                  <path d="M0,180 Q50,160 100,140 T200,100 T300,80 T400,60 T500,40" fill="none" stroke="#536EB8" stroke-width="2"/>
+                  <path d="M0,190 Q50,180 100,170 T200,150 T300,130 T400,110 T500,90 L500,200 L0,200 Z" fill="url(#redGrad)"/>
+                  <path d="M0,190 Q50,180 100,170 T200,150 T300,130 T400,110 T500,90" fill="none" stroke="#D23345" stroke-width="2"/>
+                </svg>
+              </div>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-item"><span class="legend-color blue"></span>탈퇴회원</span>
+              <span class="legend-item"><span class="legend-color red"></span>신규회원</span>
+            </div>
+          </div>
+
+          <!-- 연도별 공제 수지 현황 -->
+          <div class="chart-card">
+            <div class="chart-card-header">
+              <span class="chart-card-title">연도별 공제 수지 현황</span>
+              <button class="more-btn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="4" cy="10" r="1.5" fill="#999"/><circle cx="10" cy="10" r="1.5" fill="#999"/><circle cx="16" cy="10" r="1.5" fill="#999"/></svg></button>
+            </div>
+            <div class="stacked-chart-container">
+              <div class="stacked-y-axis">
+                <span>8,000,000</span>
+                <span>7,000,000</span>
+                <span>6,000,000</span>
+                <span>5,000,000</span>
+                <span>4,000,000</span>
+                <span>3,000,000</span>
+                <span>2,000,000</span>
+                <span>1,000,000</span>
+              </div>
+              <div class="stacked-chart">
+                <div class="stacked-bar-group">
+                  <div class="stacked-bar">
+                    <div class="stacked-segment blue" style="height: 40px;"></div>
+                    <div class="stacked-segment red" style="height: 30px;"></div>
+                  </div>
+                  <span class="stacked-label">2022</span>
+                </div>
+                <div class="stacked-bar-group">
+                  <div class="stacked-bar">
+                    <div class="stacked-segment blue" style="height: 60px;"></div>
+                    <div class="stacked-segment red" style="height: 45px;"></div>
+                  </div>
+                  <span class="stacked-label">2023</span>
+                </div>
+                <div class="stacked-bar-group">
+                  <div class="stacked-bar">
+                    <div class="stacked-segment blue" style="height: 100px;"></div>
+                    <div class="stacked-segment red" style="height: 60px;"></div>
+                    <span class="bar-annotation blue-ann">17362900000</span>
+                  </div>
+                  <span class="stacked-label">2024</span>
+                </div>
+                <div class="stacked-bar-group">
+                  <div class="stacked-bar">
+                    <div class="stacked-segment blue" style="height: 130px;"></div>
+                    <div class="stacked-segment red" style="height: 80px;"></div>
+                    <span class="bar-annotation green-ann">+8813000000</span>
+                  </div>
+                  <span class="stacked-label">2025</span>
+                </div>
+              </div>
+            </div>
+            <div class="chart-legend center">
+              <span class="legend-item"><span class="legend-color blue"></span>Total</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Data Table Section -->
+        <div class="table-section">
+          <div class="table-header">
+            <span class="table-title">상세 데이터</span>
+            <span class="table-count">총계 4,261</span>
+            <button class="more-btn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="4" cy="10" r="1.5" fill="#999"/><circle cx="10" cy="10" r="1.5" fill="#999"/><circle cx="16" cy="10" r="1.5" fill="#999"/></svg></button>
+          </div>
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>기준년도</th>
+                  <th>기준월</th>
+                  <th>지역_대</th>
+                  <th>지역_소</th>
+                  <th>업종_대</th>
+                  <th>업종_소</th>
+                  <th>신규가입</th>
+                  <th>탈퇴건수</th>
+                  <th>매출액</th>
+                  <th>순매출액</th>
+                  <th>공제지급액</th>
+                  <th>활성회원수</th>
+                  <th>공제 운용자산</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>2022</td>
+                  <td>01</td>
+                  <td>경기도</td>
+                  <td>수원시</td>
+                  <td>소매업</td>
+                  <td>편의점</td>
+                  <td>15</td>
+                  <td>2</td>
+                  <td>21,000,000</td>
+                  <td>800,000</td>
+                  <td>0</td>
+                  <td>13</td>
+                  <td>800,000</td>
+                </tr>
+                <tr>
+                  <td>2022</td>
+                  <td>01</td>
+                  <td>경기도</td>
+                  <td>수원시</td>
+                  <td>소매업</td>
+                  <td>편의점</td>
+                  <td>15</td>
+                  <td>2</td>
+                  <td>21,000,000</td>
+                  <td>800,000</td>
+                  <td>0</td>
+                  <td>13</td>
+                  <td>800,000</td>
+                </tr>
+                <tr>
+                  <td>2022</td>
+                  <td>01</td>
+                  <td>경기도</td>
+                  <td>수원시</td>
+                  <td>소매업</td>
+                  <td>편의점</td>
+                  <td>15</td>
+                  <td>2</td>
+                  <td>21,000,000</td>
+                  <td>800,000</td>
+                  <td>0</td>
+                  <td>13</td>
+                  <td>800,000</td>
+                </tr>
+                <tr>
+                  <td>2022</td>
+                  <td>01</td>
+                  <td>경기도</td>
+                  <td>수원시</td>
+                  <td>소매업</td>
+                  <td>편의점</td>
+                  <td>15</td>
+                  <td>2</td>
+                  <td>21,000,000</td>
+                  <td>800,000</td>
+                  <td>0</td>
+                  <td>13</td>
+                  <td>800,000</td>
+                </tr>
+                <tr>
+                  <td>2022</td>
+                  <td>01</td>
+                  <td>경기도</td>
+                  <td>수원시</td>
+                  <td>소매업</td>
+                  <td>편의점</td>
+                  <td>15</td>
+                  <td>2</td>
+                  <td>21,000,000</td>
+                  <td>800,000</td>
+                  <td>0</td>
+                  <td>13</td>
+                  <td>800,000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-footer">
+            <div class="rows-per-page">
+              <span>페이지당</span>
+              <select>
+                <option>10개 항목</option>
+              </select>
+            </div>
+            <div class="pagination">
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn">4</button>
+              <button class="page-btn">5</button>
+              <button class="page-btn nav">&gt;</button>
+              <button class="page-btn nav">&gt;&gt;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
