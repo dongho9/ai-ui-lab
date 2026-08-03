@@ -197,7 +197,7 @@ body {
 .card-title-group {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 24px;
 }
 
 .card-title {
