@@ -436,8 +436,8 @@ body {
   border-radius: 8px;
 }
 
-.quarter-bar.yellow {
-  background: linear-gradient(180deg, #f5c842 0%, #e5b832 100%);
+.quarter-bar.red {
+  background: linear-gradient(180deg, rgba(235, 82, 99, 0.7) 0%, #d23345 100%);
 }
 
 .quarter-bar.red {
