@@ -178,6 +178,7 @@ body {
 /* Cards Row */
 .cards-row {
   display: flex;
+  flex-direction: row;
   gap: 24px;
 }
 
@@ -994,7 +995,7 @@ body {
 @media (max-width: 1200px) {
   .cards-row,
   .charts-row {
-    flex-direction: column;
+    flex-direction: row;
   }
   
   .header-nav {
